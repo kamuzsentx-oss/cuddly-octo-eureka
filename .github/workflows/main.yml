@@ -1,0 +1,18 @@
+name: Windows VM
+
+on:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+
+    steps:
+      - name: Ver informações do Windows
+        run: |
+          systeminfo
+          echo "Windows runner iniciado com sucesso."
+
+      - name: Manter o job executando
+        run: |
+          Start-Sleep -Seconds 3600
